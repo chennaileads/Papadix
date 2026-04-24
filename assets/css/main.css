@@ -2713,6 +2713,7 @@ span {
   text-transform: capitalize;
   z-index: 9;
   font-weight: 700;
+  padding-top: 70px;
 }
 @media (max-width: 1399px) {
   .breadcrumb-wrapper .page-heading h1 {
