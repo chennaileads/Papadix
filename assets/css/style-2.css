@@ -1,0 +1,28 @@
+:root {
+
+    --body: #ffffff;
+    --black: #000000;
+    --white: #ffffff;
+
+    /* 🔴 Main Brand (Papadix Red) */
+    --theme: #C62828;
+
+    /* 🟡 Accent (Golden Wave) */
+    --theme2: #F4C430;
+
+    /* 🟢 Accent (Leaf Green) */
+    --theme3: #2E7D32;
+
+    /* 🟤 Text / Header (FOODS color) */
+    --header: #3B1F1A;
+    --text: #6A4E42;
+
+    /* Backgrounds */
+    --bg: #FFF8E7;   /* warm cream */
+    --bg2: #2E7D32;  /* green section */
+    --bg3: #FFF3D1;  /* light yellow */
+
+    /* Borders & Shadow */
+    --border: #E6C9A8;
+    --box-shadow: 0px 4px 20px rgba(198, 40, 40, 0.15);
+}
